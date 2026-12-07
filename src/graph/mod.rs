@@ -1,1 +1,2 @@
+mod dsu;
 mod lca;
